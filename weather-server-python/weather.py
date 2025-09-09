@@ -100,4 +100,5 @@ Forecast: {period['detailedForecast']}
 
 if __name__ == "__main__":
     # Initialize and run the server
+    print("Server starting...")
     mcp.run(transport='stdio')
